@@ -379,3 +379,67 @@ html[lang="de"] #view-pdp section[data-screen-label="How it works"] h2{zoom:1;fo
   [data-compare] [style*="grid-template-columns"]>div{min-width:0;overflow-wrap:anywhere;hyphens:auto}
   [data-compare] [style*="padding: 16px 12px"],[data-compare] [style*="padding: 8px 12px"]{padding-left:6px!important;padding-right:6px!important}
 }
+
+/* Product gallery: 8 thumbnails, two rows of four on phones */
+@media (max-width:640px){[data-thumbs]{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}}
+
+/* Pitch header art. Desktop: whole image on the right/behind the text, never cropped sideways; edges fade into the section colour. */
+[data-pitch-art] img{display:block;width:100%;height:100%;object-fit:cover}
+@media (min-width:901px){
+  [data-screen-label="Pitch"]{position:relative;overflow:hidden}
+  [data-screen-label="Pitch"]>[data-cols-2]{grid-template-columns:minmax(0,min(600px,41vw))!important}
+  [data-screen-label="Pitch"]>[data-cols-2]>div:first-child{position:relative;z-index:1}
+  /* benefits stay on one line in the narrower text column */
+  [data-screen-label="Pitch"] div:has(>span>svg[width="42"]){flex-wrap:nowrap!important;gap:clamp(10px,1.4vw,22px)!important}
+  [data-screen-label="Pitch"] span:has(>svg[width="42"]){font-size:clamp(14px,1.45vw,22px)!important;gap:8px!important;white-space:nowrap}
+  [data-screen-label="Pitch"] svg[width="42"]{width:clamp(22px,2.2vw,32px);height:auto}
+  [data-pitch-art]{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(100%,calc((100svh - 110px)*1.946));aspect-ratio:2102/1080;
+    -webkit-mask-image:linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent),linear-gradient(to right,transparent,#000 8%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent),linear-gradient(to right,transparent,#000 8%);mask-composite:intersect}
+}
+@media (max-width:900px){
+  [data-screen-label="Pitch"]{padding-bottom:0!important;background:rgb(5,68,36)!important}
+  [data-pitch-art]{display:block;margin:-8px calc(-1 * clamp(16px,4vw,48px)) 0;aspect-ratio:1080/1100;
+    -webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%);mask-image:linear-gradient(to bottom,transparent,#000 12%)}
+  [data-pitch-art] img{object-position:50% 66%}
+}
+@media (min-width:901px) and (max-width:1200px){
+  html[lang="de"] [data-screen-label="Pitch"] span:has(>svg[width="42"]){font-size:13px!important;gap:6px!important}
+  html[lang="de"] [data-screen-label="Pitch"] div:has(>span>svg[width="42"]){gap:10px!important}
+  html[lang="de"] [data-screen-label="Pitch"] svg[width="42"]{width:22px;height:22px}
+}
+
+/* Pitch on phones: title, short text, three benefits across, picture, button, reviews, then Tear / Chew / Done */
+@media (max-width:900px){
+  [data-screen-label="Pitch"]>[data-cols-2]{display:flex!important;flex-direction:column;align-items:stretch!important;gap:16px!important}
+  [data-screen-label="Pitch"] [data-p-col]{display:contents!important}
+  [data-p-title]{order:1}
+  [data-p-desc]{order:2;max-width:none!important;font-size:clamp(11.5px,3.45vw,17px)!important}
+  [data-p-benefits]{order:3}
+  [data-p-rule]{display:none!important}
+  [data-pitch-art]{order:4}
+  [data-p-actions]{order:5}
+  [data-p-steps]{order:6}
+  html[lang] [data-screen-label="Pitch"] [data-p-benefits]{flex-wrap:nowrap!important;justify-content:space-between!important;align-items:center;gap:6px!important;width:100%}
+  html[lang] [data-screen-label="Pitch"] [data-p-benefits]>span{font-size:clamp(12px,3.9vw,22px)!important;gap:5px!important;white-space:nowrap}
+  html[lang] [data-screen-label="Pitch"] [data-p-benefits] svg{width:clamp(20px,6.4vw,34px)!important;height:auto!important;flex:0 0 auto}
+  [data-screen-label="Pitch"]{padding-bottom:32px!important}
+  [data-pitch-art]{margin-top:-12px!important;margin-bottom:-8px!important;aspect-ratio:1080/1040!important;
+    -webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 92%,transparent)!important;mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 92%,transparent)!important}
+  /* absolute image so the crop box, not the tall file, sets the height inside the flex column */
+  [data-pitch-art]{position:relative;min-height:0;flex:none}
+  [data-pitch-art] img{position:absolute;inset:0;object-position:50% 64%!important}
+}
+/* German benefit words are longer: smaller type and icons so all three fit across */
+@media (max-width:900px){
+  html[lang="de"] [data-screen-label="Pitch"] [data-p-benefits]>span{font-size:clamp(10.5px,3.25vw,20px)!important;gap:4px!important}
+  html[lang="de"] [data-screen-label="Pitch"] [data-p-benefits] svg{width:clamp(17px,5.2vw,30px)!important}
+}
+/* New plan cards on phones: price stays on one line, text column takes the rest */
+@media (max-width:600px){
+  html[lang] [data-plan-selector] button[data-plan]{grid-template-columns:22px minmax(0,1fr) max-content!important;gap:10px!important;padding:14px 12px!important}
+  html[lang] [data-plan-selector] button[data-plan]>span:nth-child(3){white-space:nowrap!important}
+  html[lang] [data-plan-selector] button[data-plan]>span:nth-child(3)>span{white-space:nowrap!important}
+  html[lang] [data-plan-selector] button[data-plan]>span:nth-child(3)>span:first-child{font-size:18px!important}
+  html[lang] [data-plan-selector] button[data-plan]>span:nth-child(3)>span:first-child>span{font-size:11px!important}
+}

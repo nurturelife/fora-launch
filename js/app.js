@@ -5,7 +5,7 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var GREEN = '#0B3B23', LIME = '#C9F542';
 
-  var state = { plan: 'three_month', qty: 1, gallery: 0, reviewFilter: C.reviewFilters[0], openFaq: 0, scrolled: false, done: false, touched: {} };
+  var state = { plan: 'one_month', qty: 1, gallery: 0, reviewFilter: C.reviewFilters[0], openFaq: 0, scrolled: false, done: false, touched: {} };
 
   // Analytics hook: Meta CAPI / TikTok / GA connect here later.
   function track(event, data) {

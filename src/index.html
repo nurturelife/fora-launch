@@ -47,27 +47,27 @@
 
   
   <!-- Pitch: sized to fit one desktop screen below the announcement bar + nav (~110px). Type and gaps scale with viewport height so the CTA stays above the fold. -->
-  <section data-screen-label="Pitch" data-pitch="1" style="background: rgb(11, 59, 35); color: rgb(250, 250, 244); padding: clamp(28px, 4vh, 56px) clamp(16px, 4vw, 48px); min-height: calc(100vh - 110px); min-height: calc(100svh - 110px); display: flex; align-items: center;">
+  <section data-screen-label="Pitch" data-pitch="1" style="background: rgb(6, 71, 39); color: rgb(250, 250, 244); padding: clamp(28px, 4vh, 56px) clamp(16px, 4vw, 48px); min-height: calc(100vh - 110px); min-height: calc(100svh - 110px); display: flex; align-items: center;">
     <div data-cols-2="1" style="max-width: 1320px; width: 100%; margin: 0px auto; display: grid; grid-template-columns: minmax(0px, 1.1fr) minmax(0px, 0.9fr); gap: clamp(28px, 5vw, 80px); align-items: center;">
-      <div style="display: flex; flex-direction: column; gap: clamp(14px, 2.2vh, 26px); min-width: 0px;">
-        <h2 style="margin: 0px; letter-spacing: -0.02em; line-height: 0.98; font-size: clamp(36px, min(5.4vw, 7.6vh), 80px); text-wrap: balance;">{{x2.01}} <span style="color: rgb(201, 245, 66);">{{x2.02}}</span></h2>
-        <p style="margin: 0px; max-width: 48ch; font-size: clamp(16px, min(1.3vw, 2.3vh), 20px); line-height: 1.45; color: rgba(250, 250, 244, 0.9); text-wrap: pretty;">{{x2.03}}</p>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px 32px; line-height: 1;">
+      <div data-p-col style="display: flex; flex-direction: column; gap: clamp(14px, 2.2vh, 26px); min-width: 0px;">
+        <h2 data-p-title style="margin: 0px; letter-spacing: -0.02em; line-height: 0.98; font-size: clamp(36px, min(5.4vw, 7.6vh), 80px); text-wrap: balance;">{{x2.01}} <span style="color: rgb(201, 245, 66);">{{x2.02}}</span></h2>
+        <p data-p-desc style="margin: 0px; max-width: 48ch; font-size: clamp(16px, min(1.3vw, 2.3vh), 20px); line-height: 1.45; color: rgba(250, 250, 244, 0.9); text-wrap: pretty;">{{x2.03}}</p>
+        <div data-p-benefits style="display: flex; flex-wrap: wrap; gap: 10px 32px; line-height: 1;">
           <span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 700; font-size: clamp(25px, min(1.95vw, 3.6vh), 29px); letter-spacing: 0.01em;"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="rgb(201, 245, 66)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M7.5 12c1.5-1.6 3-1.6 4.5 0s3 1.6 4.5 0"/></svg>{{x2.04}}</span>
           <span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 700; font-size: clamp(25px, min(1.95vw, 3.6vh), 29px); letter-spacing: 0.01em;"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="rgb(201, 245, 66)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l7 2.8v5.2c0 4.1-2.9 7.6-7 9-4.1-1.4-7-4.9-7-9V6.3z"/></svg>{{x2.05}}</span>
           <span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 700; font-size: clamp(25px, min(1.95vw, 3.6vh), 29px); letter-spacing: 0.01em;"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="rgb(201, 245, 66)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5.5 13.5H12L11 21l7.5-10.5H12z"/></svg>{{x2.06}}</span>
         </div>
-        <div style="height: 1px; background: rgba(250, 250, 244, 0.22);"></div>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px clamp(20px, 3vw, 44px); font-weight: 700; font-size: clamp(20px, min(2vw, 3vh), 30px); letter-spacing: -0.01em; line-height: 1;">
+        <div data-p-rule style="height: 1px; background: rgba(250, 250, 244, 0.22);"></div>
+        <div data-p-steps style="display: flex; flex-wrap: wrap; gap: 12px clamp(20px, 3vw, 44px); font-weight: 700; font-size: clamp(20px, min(2vw, 3vh), 30px); letter-spacing: -0.01em; line-height: 1;">
           <span style="display: inline-flex; align-items: baseline; gap: 8px;"><span style="color: rgb(255, 90, 31); font-size: 13px; letter-spacing: 0.1em; font-weight: 800;">01</span>{{x2.07}}</span><span style="display: inline-flex; align-items: baseline; gap: 8px;"><span style="color: rgb(255, 90, 31); font-size: 13px; letter-spacing: 0.1em; font-weight: 800;">02</span>{{x2.08}}</span><span style="display: inline-flex; align-items: baseline; gap: 8px;"><span style="color: rgb(255, 90, 31); font-size: 13px; letter-spacing: 0.1em; font-weight: 800;">03</span>{{x2.09}}</span>
         </div>
-        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px;">
+        <div data-p-actions style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px;">
           <a href="#top" data-track="pitch_cta_click" class="scp1" style="display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: rgb(255, 90, 31); color: rgb(11, 59, 35); border-radius: 6px; padding: 18px 32px; font-weight: 900; font-stretch: 108%; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; min-height: 56px; max-width: 100%;">{{x2.10}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
           <span style="font-size: 14px; color: rgba(250, 250, 244, 0.85); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;"><span style="color: rgb(255, 90, 31); letter-spacing: 2px; font-size: 14px;">★★★★★</span><strong style="color: rgb(201, 245, 66); font-weight: 800;">4.8</strong>{{x2.11}}<span style="opacity: 0.5;">·</span>{{x2.12}}</span>
         </div>
       </div>
-      <!-- PITCH IMAGE: swap the src/alt on #pitch-image only. The frame keeps a fixed 1:1 box and crops with object-fit, so any image size works without moving the layout. -->
-      <div data-end="1" data-pitch-image-frame="1" style="position: relative; overflow: hidden; border-radius: 10px; aspect-ratio: 1 / 1; width: min(100%, 560px, calc(100vh - 240px)); width: min(100%, 560px, calc(100svh - 240px)); justify-self: end; min-width: 0px; background: rgb(201, 245, 66); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);"><img id="pitch-image" src="{{root}}assets/img/pitch-hero.webp" alt="{{x2.13}}" fetchpriority="high" decoding="async" width="800" height="800" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+      <!-- PITCH ART: full background on desktop, full-width band below the text on phones. Swap the two files; sizing lives in css/styles.css [data-pitch-art]. -->
+      <picture data-pitch-art><source media="(max-width:900px)" srcset="{{root}}assets/img/header-mobile.webp" width="1080" height="2079"><img id="pitch-image" src="{{root}}assets/img/header-desktop.webp" alt="{{x2.13}}" fetchpriority="high" decoding="async" width="2102" height="1080"></picture>
     </div>
   </section>
 
@@ -78,23 +78,25 @@
       
       <div data-sticky-col="1" style="position: sticky; top: 24px;">
         <div style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 8px; background: rgb(201, 245, 66); width: 100%; aspect-ratio: 1 / 1; max-height: min(720px, 80vh);">
-          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/hero-01-pouch-pack.webp" alt="{{hero.01a}}" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
-          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/hero-02-pack-open.webp" alt="{{hero.02a}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
-          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/hero-03-hand.webp" alt="{{hero.03a}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
-          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/hero-04-28-packs.webp" alt="{{hero.04a}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
-          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/hero-05-greens.webp" alt="{{hero.05a}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-1-packshot.webp" alt="{{pdp.alt1}}" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-2-how-it-works.webp" alt="{{pdp.alt2}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-3-whats-inside.webp" alt="{{pdp.alt3}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-4-old-routine.webp" alt="{{pdp.alt4}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-5-taste.webp" alt="{{pdp.alt5}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-6-28-days.webp" alt="{{pdp.alt6}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-7-pocket.webp" alt="{{pdp.alt7}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
+          <div style="flex: 0 0 100%; min-width: 0px; scroll-snap-align: start; position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px;"><img src="{{root}}assets/img/pdp-8-nutrition.webp" alt="{{pdp.alt8}}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;"></div>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0px, 1fr)); gap: 8px; margin-top: 10px;">
+        <div data-thumbs style="display: grid; grid-template-columns: repeat(8, minmax(0px, 1fr)); gap: 6px; margin-top: 10px;">
           
-            <button type="button" class="scp2" aria-label="{{hero.06a}}" style="border:1.5px solid #0B3B23;background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:1"><img src="{{root}}assets/img/hero-01-pouch-pack.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
-          
-            <button type="button" class="scp2" aria-label="{{hero.07a}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/hero-02-pack-open.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
-          
-            <button type="button" class="scp2" aria-label="{{hero.08a}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/hero-03-hand.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
-          
-            <button type="button" class="scp2" aria-label="{{hero.09a}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/hero-04-28-packs.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
-          
-            <button type="button" class="scp2" aria-label="{{hero.10a}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/hero-05-greens.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show1}}" style="border:1.5px solid #0B3B23;background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:1"><img src="{{root}}assets/img/pdp-1-packshot.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show2}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-2-how-it-works.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show3}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-3-whats-inside.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show4}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-4-old-routine.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show5}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-5-taste.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show6}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-6-28-days.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show7}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-7-pocket.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
+            <button type="button" class="scp2" aria-label="{{pdp.show8}}" style="border:1.5px solid rgba(11,59,35,.14);background:#C9F542;border-radius:6px;padding:0;overflow:hidden;aspect-ratio:1/1;display:block;position:relative;opacity:.7"><img src="{{root}}assets/img/pdp-8-nutrition.webp" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></button>
           
         </div>
       </div>
@@ -132,42 +134,41 @@
             <div style="font-size: 13px; color: rgb(62, 107, 80);">{{hero.26}}</div>
           </div>
           
-            <button data-track="plan_selected" data-plan="three_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: center; text-align: left; width: 100%; border: 2px solid rgb(11, 59, 35); background: rgb(243, 252, 217); color: rgb(11, 59, 35); border-radius: 10px; padding: 16px 18px; transition: border-color 0.15s, background 0.15s;">
+            <button data-track="plan_selected" data-plan="one_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: center; text-align: left; width: 100%; border: 2px solid rgb(11, 59, 35); background: rgb(243, 252, 217); color: rgb(11, 59, 35); border-radius: 10px; padding: 16px 18px; transition: border-color 0.15s, background 0.15s;">
               <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center;"><span style="width: 12px; height: 12px; border-radius: 50%; background: rgb(11, 59, 35);"></span></span>
               <span style="display: flex; flex-direction: column; gap: 5px; min-width: 0px;">
-                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{hero.27}}</span><span style="display: inline-block; background: rgb(201, 245, 66); color: rgb(11, 59, 35); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{hero.28}}</span></span>
-                <span style="font-size: 13px; color: rgb(62, 107, 80); display: flex; flex-wrap: wrap; gap: 4px 10px;"><span>{{x2.24}}</span><span style="font-weight: 700; color: rgb(11, 59, 35);">{{hero.30}}</span></span>
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.m.name}}</span><span style="display: inline-block; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{plan.m.tag}}</span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.m.billed}}</span>
+                <span style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: rgb(255, 90, 31);">{{plan.m.save}}</span>
               </span>
               <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
-                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{price.three}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{x2.25}}</span></span>
-                <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{hero.32}}</span>
-                <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);">{{hero.33}}</span>
+                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{plan.m.price}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{plan.per}}</span></span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.m.day}}</span>
               </span>
             </button>
           
-            <button data-track="plan_selected" data-plan="one_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: center; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 10px; padding: 16px 18px; transition: border-color 0.15s, background 0.15s;">
+            <button data-track="plan_selected" data-plan="three_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: center; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 10px; padding: 16px 18px; transition: border-color 0.15s, background 0.15s;">
               <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
               <span style="display: flex; flex-direction: column; gap: 5px; min-width: 0px;">
-                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{hero.34}}</span><span style="display: inline-block; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{hero.35}}</span></span>
-                <span style="font-size: 13px; color: rgb(62, 107, 80); display: flex; flex-wrap: wrap; gap: 4px 10px;"><span>{{x2.26}}</span><span style="font-weight: 700; color: rgb(11, 59, 35);">{{hero.37}}</span></span>
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.q.name}}</span><span style="display: inline-block; background: rgb(201, 245, 66); color: rgb(11, 59, 35); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{plan.q.tag}}</span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.q.billed}}</span>
+                <span style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: rgb(255, 90, 31);">{{plan.q.save}}</span>
               </span>
               <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
-                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{price.one}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{x2.25}}</span></span>
-                <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{hero.39}}</span>
-                <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);">{{hero.40}}</span>
+                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{plan.q.price}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{plan.per}}</span></span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.q.day}}</span>
               </span>
             </button>
           
             <button data-track="plan_selected" data-plan="one_time" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: center; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 10px; padding: 16px 18px; transition: border-color 0.15s, background 0.15s;">
               <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
               <span style="display: flex; flex-direction: column; gap: 5px; min-width: 0px;">
-                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{hero.41}}</span><span style="display: none; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;"></span></span>
-                <span style="font-size: 13px; color: rgb(62, 107, 80); display: flex; flex-wrap: wrap; gap: 4px 10px;"><span>{{hero.42}}</span><span style="font-weight: 700; color: rgb(11, 59, 35);">{{hero.43}}</span></span>
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 18px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.o.name}}</span><span style="display: none;"></span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.o.billed}}</span>
               </span>
               <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
-                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{price.once}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;"></span></span>
-                <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{hero.45}}</span>
-                <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);"></span>
+                <span style="font-weight: 900; font-size: 24px; letter-spacing: -0.02em; line-height: 1;">{{plan.o.price}}</span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.o.day}}</span>
               </span>
             </button>
 
@@ -178,7 +179,7 @@
           <button data-track="hero_cta_click" class="scp1" style="display: flex; justify-content: center; align-items: center; gap: 14px; width: 100%; background: rgb(255, 90, 31); color: rgb(250, 250, 244); border: 0px; border-radius: 8px; padding: 20px 22px; font-weight: 900; font-stretch: 108%; font-size: clamp(17px, 1.4vw, 21px); letter-spacing: 0.1em; text-transform: uppercase; min-height: 66px;">
             <span>{{hero.46}}</span>
           </button>
-          <div data-sel-total style="text-align: center; font-size: 13px; font-weight: 700; color: rgb(62, 107, 80);">{{hero.47}}</div>
+          <div data-sel-total style="text-align: center; font-size: 13px; font-weight: 700; color: rgb(62, 107, 80);">{{plan.cta_note}}</div>
           <div data-trust-row style="display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 12.5px; font-weight: 600; color: rgb(11, 59, 35); justify-content: center; align-items: center; text-align: center; border-top: 1px solid rgba(11, 59, 35, 0.14); padding-top: 14px;">
             <span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; flex-shrink: 0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgb(11, 59, 35)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>{{x2.27}}</span>
             <span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; flex-shrink: 0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgb(11, 59, 35)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{hero.49}}</span>
@@ -655,50 +656,46 @@
           <div style="font-size: 13px; color: rgb(62, 107, 80);">{{offer-repeat.04}}</div>
         </div>
         
-          <button data-track="plan_selected" data-plan="three_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 2px solid rgb(11, 59, 35); background: rgb(243, 252, 217); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
-            <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: rgb(11, 59, 35);"></span></span>
-            <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
-              <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em;">{{offer-repeat.05}}</span><span style="display: inline-block; background: rgb(201, 245, 66); color: rgb(11, 59, 35); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{offer-repeat.06}}</span></span>
-              <span style="font-size: 13px; color: rgb(62, 107, 80);">{{offer-repeat.07}}</span>
-              <span style="font-size: 13px; font-weight: 600;">{{offer-repeat.08}}</span>
-            </span>
-            <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; white-space: nowrap;">
-              <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{offer-repeat.09}}</span>
-              <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{offer-repeat.10}}</span>
-              <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);">{{offer-repeat.11}}</span>
-            </span>
-          </button>
-        
-          <button data-track="plan_selected" data-plan="one_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
-            <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
-            <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
-              <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em;">{{offer-repeat.12}}</span><span style="display: inline-block; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{offer-repeat.13}}</span></span>
-              <span style="font-size: 13px; color: rgb(62, 107, 80);">{{x2.26}}</span>
-              <span style="font-size: 13px; font-weight: 600;">{{offer-repeat.15}}</span>
-            </span>
-            <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; white-space: nowrap;">
-              <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{offer-repeat.16}}</span>
-              <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{offer-repeat.17}}</span>
-              <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);">{{offer-repeat.18}}</span>
-            </span>
-          </button>
-        
-          <button data-track="plan_selected" data-plan="one_time" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
-            <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
-            <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
-              <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em;">{{offer-repeat.19}}</span><span style="display: none; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;"></span></span>
-              <span style="font-size: 13px; color: rgb(62, 107, 80);">{{offer-repeat.20}}</span>
-              <span style="font-size: 13px; font-weight: 600;">{{offer-repeat.21}}</span>
-            </span>
-            <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; white-space: nowrap;">
-              <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{offer-repeat.22}}</span>
-              <span style="font-size: 13px; font-weight: 800; color: rgb(255, 90, 31);">{{offer-repeat.23}}</span>
-              <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(62, 107, 80);"></span>
-            </span>
-          </button>
+          <button data-track="plan_selected" data-plan="one_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 2px solid rgb(11, 59, 35); background: rgb(243, 252, 217); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
+              <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: rgb(11, 59, 35);"></span></span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.m.name}}</span><span style="display: inline-block; background: rgb(11, 59, 35); color: rgb(201, 245, 66); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{plan.m.tag}}</span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.m.billed}}</span>
+                <span style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: rgb(255, 90, 31);">{{plan.m.save}}</span>
+              </span>
+              <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
+                <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{plan.m.price}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{plan.per}}</span></span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.m.day}}</span>
+              </span>
+            </button>
+          
+            <button data-track="plan_selected" data-plan="three_month" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
+              <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.q.name}}</span><span style="display: inline-block; background: rgb(201, 245, 66); color: rgb(11, 59, 35); font-size: 10px; font-weight: 900; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 3px;">{{plan.q.tag}}</span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.q.billed}}</span>
+                <span style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: rgb(255, 90, 31);">{{plan.q.save}}</span>
+              </span>
+              <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
+                <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{plan.q.price}}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0px;">{{plan.per}}</span></span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.q.day}}</span>
+              </span>
+            </button>
+          
+            <button data-track="plan_selected" data-plan="one_time" class="scp2" style="display: grid; grid-template-columns: 22px minmax(0px, 1fr) auto; gap: 14px; align-items: start; text-align: left; width: 100%; border: 1.5px solid rgba(11, 59, 35, 0.2); background: rgb(255, 255, 255); color: rgb(11, 59, 35); border-radius: 8px; padding: 18px 16px; transition: border-color 0.15s, background 0.15s;">
+              <span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(11, 59, 35); display: grid; place-items: center; margin-top: 2px;"><span style="width: 12px; height: 12px; border-radius: 50%; background: transparent;"></span></span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0px;">
+                <span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span style="font-weight: 900; font-size: 17px; letter-spacing: -0.01em; line-height: 1.1;">{{plan.o.name}}</span><span style="display: none;"></span></span>
+                <span style="flex-basis: 100%; font-size: 13px; color: rgb(62, 107, 80);">{{plan.o.billed}}</span>
+              </span>
+              <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap;">
+                <span style="font-weight: 900; font-size: 22px; letter-spacing: -0.02em; line-height: 1;">{{plan.o.price}}</span>
+                <span style="font-size: 13px; color: rgb(62, 107, 80);">{{plan.o.day}}</span>
+              </span>
+            </button>
         
         <button data-track="add_to_cart" class="scp1" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; width: 100%; background: rgb(255, 90, 31); color: rgb(11, 59, 35); border: 0px; border-radius: 6px; padding: 20px 22px; font-weight: 900; font-stretch: 108%; font-size: 18px; letter-spacing: 0.06em; text-transform: uppercase; min-height: 64px; margin-top: 4px;">
-          <span>{{offer-repeat.24}}</span><span data-sel-total style="font-size: 13px; letter-spacing: 0px; text-transform: none; font-weight: 700; text-align: right;">{{offer-repeat.25}}</span>
+          <span>{{offer-repeat.24}}</span><span data-sel-total style="font-size: 13px; letter-spacing: 0px; text-transform: none; font-weight: 700; text-align: right;">{{plan.cta_note}}</span>
         </button>
         <div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: rgb(62, 107, 80); justify-content: center; text-align: center;">
           <span>{{offer-repeat.26}}</span><span>{{offer-repeat.27}}</span><span>{{offer-repeat.28}}</span>
@@ -891,7 +888,7 @@
       </div>
       <aside data-co-summary="1" style="position:sticky;top:24px;min-width:0">
         <button type="button" id="co-summary-toggle" data-mob="1" aria-expanded="false" style="display:flex;width:100%;align-items:center;gap:12px;background:#fff;border:1.5px solid rgba(11,59,35,.2);border-radius:8px;padding:12px;text-align:left;color:#0B3B23;min-height:64px">
-          <span style="flex:0 0 48px;width:48px;height:48px;border-radius:6px;background:#C9F542;overflow:hidden;position:relative"><img src="{{root}}assets/img/hero-01-pouch-pack.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></span>
+          <span style="flex:0 0 48px;width:48px;height:48px;border-radius:6px;background:#C9F542;overflow:hidden;position:relative"><img src="{{root}}assets/img/pdp-1-packshot.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></span>
           <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span data-co="name" style="font-weight:900;font-size:15px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></span><span data-co="toggleLabel" style="font-size:13px;color:#3E6B50">{{checkout.20}}</span></span>
           <span data-co="total" style="font-weight:900;font-size:18px;letter-spacing:-.02em"></span>
         </button>
@@ -901,7 +898,7 @@
             <a href="#plans" data-co-back style="font-size:13px;font-weight:700;color:#3E6B50;text-decoration:underline;text-underline-offset:3px">{{checkout.22}}</a>
           </div>
           <div style="display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start">
-            <div style="position:relative;width:96px;height:96px"><div style="position:absolute;inset:0;border-radius:6px;background:#C9F542;overflow:hidden"><img src="{{root}}assets/img/hero-01-pouch-pack.webp" alt="{{checkout.23a}}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div><span data-co="qty" style="position:absolute;top:-8px;right:-8px;z-index:2;width:24px;height:24px;border-radius:50%;background:#0B3B23;color:#C9F542;font-size:12px;font-weight:900;display:grid;place-items:center"></span></div>
+            <div style="position:relative;width:96px;height:96px"><div style="position:absolute;inset:0;border-radius:6px;background:#C9F542;overflow:hidden"><img src="{{root}}assets/img/pdp-1-packshot.webp" alt="{{checkout.23a}}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div><span data-co="qty" style="position:absolute;top:-8px;right:-8px;z-index:2;width:24px;height:24px;border-radius:50%;background:#0B3B23;color:#C9F542;font-size:12px;font-weight:900;display:grid;place-items:center"></span></div>
             <div style="display:flex;flex-direction:column;gap:4px;min-width:0">
               <div style="font-size:11px;letter-spacing:.14em;font-weight:700;text-transform:uppercase;color:#3E6B50">{{checkout.24}}</div>
               <div style="font-weight:900;font-size:17px;letter-spacing:-.01em;line-height:1.2">{{checkout.25}}</div>
